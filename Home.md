@@ -14,3 +14,5 @@ Wichtig für Anwender/Tester:
 
 Software Aufsetzen
 Software Update
+
+[[data transfer rates by protocol]]

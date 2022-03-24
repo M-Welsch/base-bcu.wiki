@@ -1,0 +1,17 @@
+# During Backup Conduction
+
+| Error | raised by | meaning | treatment |
+|-|-|-|-|
+| NetworkError | NetworkShare | Network is unreachable or NAS IP is errant | retry once? |
+| DockingError | Mechanics | Timeout reached during docking or undocking | retry a few times, see Notes |
+| BackupPartitionError | FileSystemWatcher | correct backup HDD cannot be found | abort backup, send Email, engage shutdown timer, see Notes |
+| MountError | Drive | backup hdd cannot be mounted | abort backup, send Email, engage shutdown timer |
+| InvalidBackupSource | BackupSource | only in case of backup via smb, if the backup source directory is not within the shared directory on the NAS | abort backup, send Email, engage shutdown timer |
+| BackupSizeRetrievalError | BackupPreparator | cannot obtain free space on backup hdd or cannot obtain space needed for next backup | go on as if there was enough space and wait for Swiper (to be implemented yet) to handle the problem |
+| UnmountError | Drive | backup hdd cannot be unmounted | undock anyway, see notes |
+
+## Addidional Notes
+
+- on `DockingError`: this can occur, if mechanics got dirty. Retrying might help. However, if this occurs, it has to be reported as a Warning
+- on `BackupPartitionError`: maybe backup HDD has been exchanged or not set up yet. In either case, the user has to fix the problem
+- on `UnmountError`: most likely someone is still on the backup HDD. He has bad luck then. If someone wants to browse through backups, the access has to be cleared through the webapp first.

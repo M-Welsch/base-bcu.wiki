@@ -1,3 +1,8 @@
+# Logging
+
+- `Error` will be reported to the user after backup. Situations causing an `Error`-log will eventually cause `Critical` Logs in the future
+- `Critical` immediately causes an email to the user and a backup server shutdown
+
 # During Backup Conduction
 
 | Error | raised by | meaning | treatment |
@@ -10,7 +15,7 @@
 | BackupSizeRetrievalError | BackupPreparator | cannot obtain free space on backup hdd or cannot obtain space needed for next backup | go on as if there was enough space and wait for Swiper (to be implemented yet) to handle the problem |
 | UnmountError | Drive | backup hdd cannot be unmounted | undock anyway, see notes |
 
-## Addidional Notes
+## Additional Notes
 
 - on `DockingError`: this can occur, if mechanics got dirty. Retrying might help. However, if this occurs, it has to be reported as a Warning
 - on `BackupPartitionError`: maybe backup HDD has been exchanged or not set up yet. In either case, the user has to fix the problem

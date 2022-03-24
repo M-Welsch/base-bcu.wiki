@@ -2,7 +2,7 @@
 
 | Error | raised by | meaning | treatment |
 |-|-|-|-|
-| NetworkError | NetworkShare | Network is unreachable or NAS IP is errant | retry once? |
+| NetworkError | NetworkShare | Network is unreachable or NAS IP is errant | reschedule backup once by 5 minutes? |
 | DockingError | Mechanics | Timeout reached during docking or undocking | retry a few times, see Notes |
 | BackupPartitionError | FileSystemWatcher | correct backup HDD cannot be found | abort backup, send Email, engage shutdown timer, see Notes |
 | MountError | Drive | backup hdd cannot be mounted | abort backup, send Email, engage shutdown timer |

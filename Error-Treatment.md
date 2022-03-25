@@ -3,7 +3,15 @@
 - `Error` will be reported to the user after backup. Situations causing an `Error`-log will eventually cause `Critical` Logs in the future
 - `Critical` immediately causes an email to the user and a backup server shutdown
 
-# During Backup Conduction
+# Errors
+
+## Misc
+
+| Error | raised by | meaning | treatment |
+|-|-|-|-|
+| ComponentOffError | SbuCommunicator | [[SBU]] does not answer on any uart interface and is therefore not available | inform user, but conduct backup, then shutdown |
+
+## During Backup Conduction
 
 | Error | raised by | meaning | treatment |
 |-|-|-|-|

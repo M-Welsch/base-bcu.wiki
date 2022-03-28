@@ -4,7 +4,7 @@ Once set up,
 
 * a udev-rule identifies the drive where the backups are to be saved
 * it creates a symlink "/dev/BACKUPHDD"
-* same rule triggers a script, which mounts the BACKUPHDD into /media/BackupHDD
+* BaSe can then run the `mount /dev/BACKUPHDD` command
 
 # Prequisites
 
@@ -12,15 +12,6 @@ Once set up,
 
 ```
 /dev/BACKUPHDD /media/BackupHDD ext4 noauto,users 0 0
-```
-
-## Script
-
-/usr/bin/mount_backup_hdd.sh
-
-```
-#!/bin/bash
-mount /dev/BACKUPHDD
 ```
 
 ## udev rule

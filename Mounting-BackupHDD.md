@@ -17,7 +17,7 @@ Once set up,
 ## udev rule
 
 ```
-ATTRS{serial}=="...", SYMLINK+="BACKUPHDD", RUN+="/bin/bash /usr/bin/mount_backup_hdd.sh"
+ATTRS{serial}=="...", SYMLINK+="BACKUPHDD"
 ```
 
 This rule has to be written during BaSe setup or exchange of the Hard drive. Some user-friendly way has to be provided

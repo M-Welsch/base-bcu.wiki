@@ -3,9 +3,8 @@
 ## Hardware
 
 - [[BCU]]
+  - [[Flowchart]]
 - [[SBU]]
-- [[Electronics]]
-- [[3D-Printing Parts]]
 
 ## Software
 

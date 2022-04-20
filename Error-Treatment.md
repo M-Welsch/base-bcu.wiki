@@ -16,7 +16,7 @@
 | Error | raised by | meaning | treatment |
 |-|-|-|-|
 | NetworkError | NetworkShare | Network is unreachable or NAS IP is errant | reschedule backup once by 5 minutes? |
-| DockingError | Mechanics | Timeout reached during docking or undocking | retry a few times, see Notes |
+| DockingError | Mechanics | Timeout reached during docking (during undocking no error is raised) | retry a few times, see Notes |
 | MountError | Drive | backup hdd cannot be mounted | abort backup, send Email, engage shutdown timer |
 | InvalidBackupSource | BackupSource | only in case of backup via smb, if the backup source directory is not within the shared directory on the NAS | abort backup, send Email, engage shutdown timer |
 | BackupSizeRetrievalError | BackupPreparator | cannot obtain free space on backup hdd or cannot obtain space needed for next backup | go on as if there was enough space and wait for Swiper (to be implemented yet) to handle the problem |

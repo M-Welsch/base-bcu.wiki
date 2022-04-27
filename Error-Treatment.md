@@ -27,4 +27,4 @@
 
 - on `DockingError`: this can occur, if mechanics got dirty. Retrying might help. However, if this occurs, it has to be reported as a Warning
 - on `BackupPartitionError`: maybe backup HDD has been exchanged or not set up yet. In either case, the user has to fix the problem
-- on `UnmountError`: most likely someone is still on the backup HDD. He has bad luck then. If someone wants to browse through backups, the access has to be cleared through the webapp first.
+- on `UnmountError`: most likely someone is still on the backup HDD. Bad luck then. If someone wants to browse through backups, the access has to be cleared through the webapp first.

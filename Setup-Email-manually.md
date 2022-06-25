@@ -1,3 +1,5 @@
+.. all deprecated, google doesn't allow "less secure apps" anymore. We need oauth2 or something
+
 # Prequisites (covered in requirement setup)
 
 ```sh

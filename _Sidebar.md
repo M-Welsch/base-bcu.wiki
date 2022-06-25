@@ -1,16 +1,13 @@
 # [[Home]]
 
-## Hardware
-
 - [[BCU]]
   - [[Flowchart]]
-- [[SBU]]
 
-## Software
-
-- [[WebApp]]
-
-### Concepts
+# Concepts
 
 - [[Error Treatment]]
 - [[Mounting BackupHDD]]
+
+# Notifier
+
+- [[Setup Email manually]]

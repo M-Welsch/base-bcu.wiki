@@ -1,13 +1,15 @@
 # Vergleichstest zu Datenübertragungsraten
 
-  * NAS und BaSe befinden sich im gleichen Netzwerk
-  * Es wird eine Datei mit etwa 1 GByte übertragen
+- NAS and BaSe are in the same LAN network
+- Cases:
+  1. one 1GB file
+  2. a bunch of files with about 1GB in total
 
-| Testfall                                      | Durchschnittliche Datenübertragungsrate |
-|-----------------------------------------------|-----------------------------------------|
-| lokale Kopie (beide HDDs über USB 3.0 am NAS) | ~45MB/s                                 |
-| iperf                                         | tbd.                                    |
-| sftp                                          | ~10MB/s                                 |
-| ftp                                           | tbd.                                    |
-| smb                                           | tbd.                                    |
-| rsync --daemon                                | tbd.                                    |
+| Testfall                                      | Transfer rate 1GB File | Transfer rate bunch |
+|-----------------------------------------------|-----------------------------------------|--|
+| lokale Kopie (beide HDDs über USB 3.0 am NAS) | ~45MB/s                                 |tbd. |
+| iperf                                         | tbd.                                    |tbd. |
+| sftp                                          | ~10MB/s                                 |tbd. |
+| ftp                                           | tbd.                                    |tbd. |
+| smb                                           | tbd.                                    |tbd. |
+| rsync --daemon                                | tbd.                                    |tbd. |

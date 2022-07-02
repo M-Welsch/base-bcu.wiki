@@ -1,15 +1,20 @@
 # Vergleichstest zu Datenübertragungsraten
 
 - NAS and BaSe are in the same LAN network
-- Cases:
-  1. one 1GB file
-  2. a bunch of files with about 1GB in total
+- Files:
+  1. one 445MB file
+  2. a bunch of files with 445MB in total (took a python environment)
+- first testcase copies the files from one hdd to another while both are connected via USB3.0 to the NAS
+- we use rsync to do the copy
 
-| Testfall                                      | Transfer rate 1GB File | Transfer rate bunch |
+| Testcase                                      | Transfer rate 445MB File | Transfer rate bunch |
 |-----------------------------------------------|-----------------------------------------|--|
-| lokale Kopie (beide HDDs über USB 3.0 am NAS) | ~45MB/s                                 |tbd. |
+| local copy from one hdd to another (USB3.0) | ~45MB/s                                 |tbd. |
 | iperf                                         | tbd.                                    |tbd. |
 | sftp                                          | ~10MB/s                                 |tbd. |
-| ftp                                           | tbd.                                    |tbd. |
+| nfs                                           | tbd.                                    |tbd. |
 | smb                                           | tbd.                                    |tbd. |
 | rsync --daemon                                | tbd.                                    |tbd. |
+
+
+With rsync command. `rsync -avh server:datasource/a_big_one/ sink_nfs --stats`: 6,05MB/s
